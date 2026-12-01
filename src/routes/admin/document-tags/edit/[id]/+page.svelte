@@ -120,7 +120,7 @@
         <ol class="breadcrumb">
             <li class="breadcrumb-item small"><a href="/admin">Admin Console</a></li>
             <li class="breadcrumb-item small"><a href="/admin/document-tags{p.toString()}">Document Tags</a></li>
-            <li class="breadcrumb-item small active">Add</li>
+            <li class="breadcrumb-item small active">Edit</li>
         </ol>
     </nav>
 </j.RowCol>

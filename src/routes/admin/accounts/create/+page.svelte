@@ -53,6 +53,8 @@
         DEX9: false, // dts broadcast
         DEX10: false, // dts archive
         DEX11: false, // dts trash
+        DEX12: false, // settings defaults
+        DEX13: false, // settings document tags
         SEND0: false, // send
         FORMS0: false, // forms
     });
@@ -149,10 +151,11 @@
             modules.DEX6 = false; // dts incoming
             modules.DEX7 = false; // dts inbox
             modules.DEX8 = false; // dts outgoing
-            modules.DEX9 = false; // dts drafts
-            modules.DEX10 = false; // dts broadcast
-            modules.DEX11 = false; // dts archive
-            modules.DEX12 = false; // dts trash
+            modules.DEX9 = false; // dts broadcast
+            modules.DEX10 = false; // dts archive
+            modules.DEX11 = false; // dts trash
+            modules.DEX12 = false; // settings defaults
+            modules.DEX13 = false; // settings document tags
         }
         if (!modules.ADMIN0) {
             modules.ADMIN1 = false; // accounts
@@ -328,6 +331,10 @@
                             <input bind:checked={modules.DEX9} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="dtsBroadcastInbox" />
                             <label class="form-check-label small" for="dtsBroadcastInbox">Broadcast Inbox <span class="fst-italic">(Tracker)</span></label>
                         </div>
+                        <div class="form-check">
+                            <input bind:checked={modules.DEX13} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="settingsDocTags" />
+                            <label class="form-check-label small" for="settingsDocTags">Document Tags <span class="fst-italic">(Settings)</span></label>
+                        </div>
                     </td>
                     <td>
                         <div class="form-check">
@@ -365,6 +372,10 @@
                         <div class="form-check">
                             <input bind:checked={modules.DEX8} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="dtsOutgoing" />
                             <label class="form-check-label small" for="dtsOutgoing">Outgoing <span class="fst-italic">(Tracker)</span></label>
+                        </div>
+                        <div class="form-check">
+                            <input bind:checked={modules.DEX12} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="settingsDefaults" />
+                            <label class="form-check-label small" for="settingsDefaults">Defaults <span class="fst-italic">(Settings)</span></label>
                         </div>
                     </td>
                 </tr>

@@ -17,10 +17,11 @@ const modulesTemplate = {
     DEX6: false, // dts incoming
     DEX7: false, // dts inbox
     DEX8: false, // dts outgoing
-    DEX9: false, // dts drafts
-    DEX10: false, // dts broadcast
-    DEX11: false, // dts archive
-    DEX12: false, // dts trash
+    DEX9: false, // dts broadcast
+    DEX10: false, // dts archive
+    DEX11: false, // dts trash
+    DEX12: false, // set defaults
+    DEX13: false, // set doc tags
     SEND0: false, // send
     FORMS0: false, // forms
 };
@@ -93,6 +94,13 @@ const permissionsTemplate = {
     'DTS.TRASH_RESTORE': false,
     'DTS.TRASH_PERMADELETE': false,
     'DTS.ARCHIVE_RETRIEVE': false,
+
+    'SET.DEFAULTS_EDIT': false,
+
+    'SET.DOCTAGS_VIEW': false,
+    'SET.DOCTAGS_CREATE': false,
+    'SET.DOCTAGS_EDIT': false,
+    'SET.DOCTAGS_DELETE': false,
 };
 
 const account = writable({});

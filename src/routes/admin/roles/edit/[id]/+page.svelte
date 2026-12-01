@@ -487,6 +487,49 @@
                     </td>
                     <td></td>
                 </tr>
+                <tr>
+                    <td>
+                        <p class="small" for="dmsDocuments"><i class="bi bi-gear me-2"></i>Defaults <span class="fst-italic">(Settings)</span></p>
+                    </td>
+                    <td>
+                        <div class="form-check">
+                            <input bind:checked={permissions['SET.DEFAULTS_EDIT']} class="form-check-input" type="checkbox" id="setDefaultsEdit" />
+                            <label class="form-check-label small" for="setDefaultsEdit">Edit</label>
+                        </div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>
+                        <p class="small" for="dmsDocuments"><i class="bi bi-tags me-2"></i>Document Tags <span class="fst-italic">(Settings)</span></p>
+                    </td>
+                    <td>
+                        <div class="form-check">
+                            <input bind:checked={permissions['SET.DOCTAGS_VIEW']} class="form-check-input" type="checkbox" id="setDocTagsView" />
+                            <label class="form-check-label small" for="setDocTagsView">View</label>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="form-check">
+                            <input bind:checked={permissions['SET.DOCTAGS_CREATE']} class="form-check-input" type="checkbox" id="setDocTagsCreate" />
+                            <label class="form-check-label small" for="setDocTagsCreate">Create</label>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="form-check">
+                            <input bind:checked={permissions['SET.DOCTAGS_EDIT']} class="form-check-input" type="checkbox" id="setDocTagsEdit" />
+                            <label class="form-check-label small" for="setDocTagsEdit">Edit</label>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="form-check">
+                            <input bind:checked={permissions['SET.DOCTAGS_DELETE']} class="form-check-input" type="checkbox" id="setDocTagsDelete" />
+                            <label class="form-check-label small" for="setDocTagsDelete">Delete</label>
+                        </div>
+                    </td>
+                </tr>
             </tbody>
         </table>
     </j.RowCol>

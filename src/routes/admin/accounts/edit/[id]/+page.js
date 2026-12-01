@@ -21,6 +21,8 @@ export async function load({ params }) {
         DEX9: false, // dts broadcast
         DEX10: false, // dts archive
         DEX11: false, // dts trash
+        DEX12: false, // settings defaults
+        DEX13: false, // settings document tags
         SEND0: false, // send
         FORMS0: false, // forms
     };

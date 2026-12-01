@@ -74,6 +74,13 @@ export async function load({ params }) {
         'DTS.TRASH_VIEW': false,
         'DTS.TRASH_RESTORE': false,
         'DTS.TRASH_PERMADELETE': false,
+
+        'SET.DEFAULTS_EDIT': false,
+
+        'SET.DOCTAGS_VIEW': false,
+        'SET.DOCTAGS_CREATE': false,
+        'SET.DOCTAGS_EDIT': false,
+        'SET.DOCTAGS_DELETE': false,
     };
 
     try {

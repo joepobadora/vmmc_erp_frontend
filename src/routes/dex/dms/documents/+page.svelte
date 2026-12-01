@@ -194,7 +194,7 @@
     <div class="d-flex flex-column flex-sm-row flex-wrap gap-3">
         <div class="stat-card bg-white shadow-sm p-3">
             <span class="small text-muted"><i class="bi bi-file-earmark-check me-2"></i>Approved / Retrieved</span>
-            <h3>{stats.approved}</h3>
+            <h3>{stats.approved ?? 0}</h3>
             <div class="d-flex justify-content-between">
                 <span class="text-success small"><i class="bi bi-check2-circle me-2"></i>For Signing</span>
             </div>
@@ -202,7 +202,7 @@
 
         <div class="stat-card bg-white shadow-sm p-3">
             <span class="small text-muted"><i class="bi bi-file-earmark-check me-2"></i>Signed</span>
-            <h3>{stats.signed}</h3>
+            <h3>{stats.signed ?? 0}</h3>
             <div class="d-flex justify-content-between">
                 <span class="text-success small"><i class="bi bi-check2-circle me-2"></i>Ready to Route</span>
             </div>

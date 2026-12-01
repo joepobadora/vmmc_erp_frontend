@@ -36,6 +36,13 @@
                 { href: '/dex/dts/trash', icon: 'bi-trash', label: 'Trash', code: 'DEX11' },
             ],
         },
+        {
+            title: 'Settings',
+            links: [
+                { href: '/dex/settings/defaults', icon: 'bi-gear', label: 'Defaults', code: 'DEX12' },
+                { href: '/dex/settings/document-tags', icon: 'bi-tags', label: 'Document Tags', code: 'DEX13' },
+            ],
+        },
     ];
 
     onMount(async () => {

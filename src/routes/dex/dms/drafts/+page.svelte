@@ -195,7 +195,7 @@
     <div class="d-flex flex-column flex-sm-row flex-wrap gap-3">
         <div class="stat-card bg-white shadow-sm p-3">
             <span class="small text-muted"><i class="bi bi-file-earmark-text me-2"></i>Drafts</span>
-            <h3>{stats.drafted}</h3>
+            <h3>{stats.drafted ?? 0}</h3>
             <div class="d-flex justify-content-between">
                 <span class="text-success small"><i class="bi bi-check2-circle me-2"></i>Ready to Post</span>
             </div>
@@ -203,7 +203,7 @@
 
         <div class="stat-card bg-white shadow-sm p-3">
             <span class="small text-muted"><i class="bi bi-file-earmark-check me-2"></i>Posted</span>
-            <h3>{stats.posted}</h3>
+            <h3>{stats.posted ?? 0}</h3>
             <div class="d-flex justify-content-between">
                 <span class="text-success small"><i class="bi bi-check2-circle me-2"></i>For Review</span>
             </div>
@@ -211,7 +211,7 @@
 
         <div class="stat-card bg-white shadow-sm p-3">
             <span class="small text-muted"><i class="bi bi-file-earmark-check me-2"></i>Reviewed</span>
-            <h3>{stats.reviewed}</h3>
+            <h3>{stats.reviewed ?? 0}</h3>
             <div class="d-flex justify-content-between">
                 <span class="text-success small"><i class="bi bi-check2-circle me-2"></i>For Approval</span>
             </div>
