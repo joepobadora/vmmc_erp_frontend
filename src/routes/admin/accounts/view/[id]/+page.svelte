@@ -128,7 +128,6 @@
                         <div class="small"><i class="bi {modules.DEX1 == true ? checked : unchecked} me-2"></i>Documents</div>
                         <div class="small"><i class="bi {modules.DEX5 == true ? checked : unchecked} me-2"></i>Trash</div>
                         <div class="small"><i class="bi {modules.DEX9 == true ? checked : unchecked} me-2"></i>Broadcast Inbox <span class="fst-italic">(Tracker)</span></div>
-                        <div class="small"><i class="bi {modules.DEX13 == true ? checked : unchecked} me-2"></i>Document Tags <span class="fst-italic">(Settings)</span></div>
                     </td>
                     <td>
                         <div class="small"><i class="bi {modules.DEX2 == true ? checked : unchecked} me-2"></i>Reference Copies</div>
@@ -143,7 +142,8 @@
                     <td>
                         <div class="small"><i class="bi {modules.DEX4 == true ? checked : unchecked} me-2"></i>Archive</div>
                         <div class="small"><i class="bi {modules.DEX8 == true ? checked : unchecked} me-2"></i>Outgoing <span class="fst-italic">(Tracker)</span></div>
-                        <div class="small"><i class="bi {modules.DEX12 == true ? checked : unchecked} me-2"></i>Defaults <span class="fst-italic">(Settings)</span></div>
+                        <!-- <div class="small"><i class="bi {modules.DEX12 == true ? checked : unchecked} me-2"></i>Defaults <span class="fst-italic">(Settings)</span></div> -->
+                        <div class="small"><i class="bi {modules.DEX13 == true ? checked : unchecked} me-2"></i>Document Tags <span class="fst-italic">(Settings)</span></div>
                     </td>
                 </tr>
                 <tr>

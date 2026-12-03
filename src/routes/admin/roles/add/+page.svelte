@@ -550,7 +550,7 @@
                     </td>
                     <td></td>
                 </tr>
-                <tr>
+                <!-- <tr>
                     <td>
                         <p class="small" for="dmsDocuments"><i class="bi bi-gear me-2"></i>Defaults <span class="fst-italic">(Settings)</span></p>
                     </td>
@@ -563,7 +563,7 @@
                     <td></td>
                     <td></td>
                     <td></td>
-                </tr>
+                </tr> -->
                 <tr>
                     <td>
                         <p class="small" for="dmsDocuments"><i class="bi bi-tags me-2"></i>Document Tags <span class="fst-italic">(Settings)</span></p>

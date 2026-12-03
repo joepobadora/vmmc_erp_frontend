@@ -254,8 +254,7 @@
                     </td>
                     <td></td>
                 </tr>
-
-                <tr>
+                <!-- <tr>
                     <td>
                         <p class="small" for="dmsDocuments"><i class="bi bi-gear me-2"></i>Defaults <span class="fst-italic">(Settings)</span></p>
                     </td>
@@ -265,10 +264,10 @@
                     <td> </td>
                     <td> </td>
                     <td> </td>
-                </tr>
+                </tr> -->
                 <tr>
                     <td>
-                        <p class="small" for="dmsDocuments"><i class="bi bi-tags me-2"></i>Document Tags</p>
+                        <p class="small" for="dmsDocuments"><i class="bi bi-tags me-2"></i>Document Tags <span class="fst-italic">(Settings)</span></p>
                     </td>
                     <td>
                         <div class="small"><i class="bi {permissions.includes('SET.DOCTAGS_VIEW') == true ? checked : unchecked} me-2"></i>View</div>

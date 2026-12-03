@@ -331,10 +331,6 @@
                             <input bind:checked={modules.DEX9} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="dtsBroadcastInbox" />
                             <label class="form-check-label small" for="dtsBroadcastInbox">Broadcast Inbox <span class="fst-italic">(Tracker)</span></label>
                         </div>
-                        <div class="form-check">
-                            <input bind:checked={modules.DEX13} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="settingsDocTags" />
-                            <label class="form-check-label small" for="settingsDocTags">Document Tags <span class="fst-italic">(Settings)</span></label>
-                        </div>
                     </td>
                     <td>
                         <div class="form-check">
@@ -373,9 +369,13 @@
                             <input bind:checked={modules.DEX8} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="dtsOutgoing" />
                             <label class="form-check-label small" for="dtsOutgoing">Outgoing <span class="fst-italic">(Tracker)</span></label>
                         </div>
-                        <div class="form-check">
+                        <!-- <div class="form-check">
                             <input bind:checked={modules.DEX12} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="settingsDefaults" />
                             <label class="form-check-label small" for="settingsDefaults">Defaults <span class="fst-italic">(Settings)</span></label>
+                        </div> -->
+                        <div class="form-check">
+                            <input bind:checked={modules.DEX13} disabled={!modules.DEX0} class="form-check-input" type="checkbox" id="settingsDocTags" />
+                            <label class="form-check-label small" for="settingsDocTags">Document Tags <span class="fst-italic">(Settings)</span></label>
                         </div>
                     </td>
                 </tr>
